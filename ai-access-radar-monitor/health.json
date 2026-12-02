@@ -1,6 +1,6 @@
 {
   "status": "degraded",
-  "checkedAt": "2026-12-01T02:25:50Z",
+  "checkedAt": "2026-12-02T02:52:25Z",
   "schedule": "every 6 hours",
   "site": {
     "url": "https://smoky-anchor-5950.hosted.pageshare.ai/?health=1",
@@ -12,7 +12,7 @@
     "manifestError": null,
     "version": "2026-08-24-1",
     "updatedAt": "2026-08-24",
-    "ageDays": 99,
+    "ageDays": 100,
     "stale": true,
     "providers": 150,
     "students": 15
@@ -20,106 +20,107 @@
   "sources": {
     "totalConfigured": 150,
     "checkedThisRun": 20,
-    "reachable": 20,
-    "failed": 0,
+    "reachable": 19,
+    "failed": 1,
     "results": [
       {
-        "url": "https://www.datalab.to/use-cases/model-training",
+        "url": "https://docs.siliconflow.com/quickstart/models",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://nlpcloud.com/pricing.html",
+        "url": "https://docs.api.nvidia.com/nim/docs/run-anywhere",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://contextual.ai/pricing",
+        "url": "https://fireworks.ai/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://fish.audio/blog/s2-1-pro-free-api/",
+        "url": "https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing-july-2025",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.camb.ai/pricing",
+        "url": "https://docs.github.com/en/github-models",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://speka.me/pricing",
+        "url": "https://docs.hyperbolic.xyz/docs/hyperbolic-pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://unorouter.com/",
+        "url": "https://help.aliyun.com/en/model-studio/model-pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://deapi.ai/",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://inferbase.ai/pricing",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://freeinference.org/",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://bazaarlink.ai/free",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://paraloncloud.com/inference",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://www.tera.gw/credits",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://aetherapi.dev/",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://www.getmorecredits.com/",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://llm.kiwi/pricing",
+        "url": "https://nebius.com/token-factory/prices",
         "ok": true,
         "status": 403
       },
       {
-        "url": "https://www.arliai.com/pricing?lang=en",
+        "url": "https://novita.ai/docs/guides/quickstart",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.llamaindex.ai/",
+        "url": "https://docs.ai21.com/docs/usage-cost",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://speechify.com/pricing-api/",
+        "url": "https://docs.clarifai.com/control/account-billing/",
+        "ok": false,
+        "status": null,
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      {
+        "url": "https://vercel.com/docs/ai-gateway/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://unstructured.io/pricing",
+        "url": "https://replicate.com/collections/try-for-free",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://modal.com/pricing",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://www.baseten.co/pricing/",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://elevenlabs.io/pricing",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://www.assemblyai.com/pricing",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://deepgram.com/pricing",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://api.jina.ai/docs",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://www.pinecone.io/pricing/",
         "ok": true,
         "status": 200
       }
