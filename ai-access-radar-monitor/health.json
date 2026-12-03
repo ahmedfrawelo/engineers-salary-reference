@@ -1,6 +1,6 @@
 {
   "status": "degraded",
-  "checkedAt": "2026-12-02T02:52:25Z",
+  "checkedAt": "2026-12-03T07:40:31Z",
   "schedule": "every 6 hours",
   "site": {
     "url": "https://smoky-anchor-5950.hosted.pageshare.ai/?health=1",
@@ -12,7 +12,7 @@
     "manifestError": null,
     "version": "2026-08-24-1",
     "updatedAt": "2026-08-24",
-    "ageDays": 100,
+    "ageDays": 101,
     "stale": true,
     "providers": 150,
     "students": 15
@@ -24,103 +24,103 @@
     "failed": 1,
     "results": [
       {
-        "url": "https://docs.siliconflow.com/quickstart/models",
+        "url": "https://docs.inceptionlabs.ai/get-started/models",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://docs.api.nvidia.com/nim/docs/run-anywhere",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://fireworks.ai/pricing",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing-july-2025",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://docs.github.com/en/github-models",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://docs.hyperbolic.xyz/docs/hyperbolic-pricing",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://help.aliyun.com/en/model-studio/model-pricing",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://nebius.com/token-factory/prices",
-        "ok": true,
-        "status": 403
-      },
-      {
-        "url": "https://novita.ai/docs/guides/quickstart",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://docs.ai21.com/docs/usage-cost",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://docs.clarifai.com/control/account-billing/",
+        "url": "https://docs.apifree.ai/model-apis/payment-pricing",
         "ok": false,
         "status": null,
         "error": "<urlopen error [Errno -2] Name or service not known>"
       },
       {
-        "url": "https://vercel.com/docs/ai-gateway/pricing",
+        "url": "https://www.quota.cheap/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://replicate.com/collections/try-for-free",
+        "url": "https://cn8.io/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://modal.com/pricing",
+        "url": "https://hoonify.com/products/inference/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.baseten.co/pricing/",
+        "url": "https://www.yepapi.com/ai-api",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://elevenlabs.io/pricing",
+        "url": "https://llm.resayil.io/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.assemblyai.com/pricing",
+        "url": "https://oxyy.ai/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://deepgram.com/pricing",
+        "url": "https://api.airforce/pricing/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://api.jina.ai/docs",
+        "url": "https://kie.ai/",
+        "ok": true,
+        "status": 403
+      },
+      {
+        "url": "https://www.routers.io/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.pinecone.io/pricing/",
+        "url": "https://plugsky.com/free-ai-api",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://www.morphllm.com/fast-apply-model",
+        "ok": true,
+        "status": 429
+      },
+      {
+        "url": "https://www.arcee.ai/trinity-builders-program",
+        "ok": true,
+        "status": 404
+      },
+      {
+        "url": "https://relace.ai/pricing",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://mancer.tech/models",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://www.awanllm.com/pricing",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://platform.lingyiwanwu.com/",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://support.anthropic.com/en/articles/9125743-what-is-the-external-researcher-access-program",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://www.anyscale.com/pricing",
         "ok": true,
         "status": 200
       }
