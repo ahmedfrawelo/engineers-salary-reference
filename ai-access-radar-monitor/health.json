@@ -1,6 +1,6 @@
 {
   "status": "degraded",
-  "checkedAt": "2026-12-03T07:40:31Z",
+  "checkedAt": "2026-12-04T07:59:34Z",
   "schedule": "every 6 hours",
   "site": {
     "url": "https://smoky-anchor-5950.hosted.pageshare.ai/?health=1",
@@ -12,7 +12,7 @@
     "manifestError": null,
     "version": "2026-08-24-1",
     "updatedAt": "2026-08-24",
-    "ageDays": 101,
+    "ageDays": 102,
     "stale": true,
     "providers": 150,
     "students": 15
@@ -20,107 +20,106 @@
   "sources": {
     "totalConfigured": 150,
     "checkedThisRun": 20,
-    "reachable": 19,
-    "failed": 1,
+    "reachable": 20,
+    "failed": 0,
     "results": [
       {
-        "url": "https://docs.inceptionlabs.ai/get-started/models",
+        "url": "https://docs.aimlapi.com/faq/free-tier",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://docs.apifree.ai/model-apis/payment-pricing",
-        "ok": false,
-        "status": null,
-        "error": "<urlopen error [Errno -2] Name or service not known>"
-      },
-      {
-        "url": "https://www.quota.cheap/",
+        "url": "https://ollama.com/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://cn8.io/",
+        "url": "https://modelscope.cn/docs/model-service/API-Inference/limits",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://hoonify.com/products/inference/",
+        "url": "https://friendli.ai/docs/guides/suite/credits",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.yepapi.com/ai-api",
+        "url": "https://moondream.ai/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://llm.resayil.io/",
+        "url": "https://docs.sarvam.ai/api/getting-started/ratelimits",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://oxyy.ai/",
+        "url": "https://poolside.ai/models",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://api.airforce/pricing/",
+        "url": "https://www.upstage.ai/pricing/api",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://kie.ai/",
-        "ok": true,
-        "status": 403
-      },
-      {
-        "url": "https://www.routers.io/",
+        "url": "https://runware.ai/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://plugsky.com/free-ai-api",
+        "url": "https://aihorde.net/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.morphllm.com/fast-apply-model",
+        "url": "https://chutes.ai/news/community-announcement-february",
         "ok": true,
-        "status": 429
+        "status": 200
       },
       {
-        "url": "https://www.arcee.ai/trinity-builders-program",
+        "url": "https://www.requesty.ai/pricing",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://aki.io/",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://www.nscale.com/product/serverless",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://www.beam.cloud/pricing",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://kilo.ai/docs/gateway/models-and-providers",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://www.aionlabs.ai/docs/rate-limits/",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://docs.llm7.io/limits",
         "ok": true,
         "status": 404
       },
       {
-        "url": "https://relace.ai/pricing",
+        "url": "https://opencode.ai/docs/zen",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://mancer.tech/models",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://www.awanllm.com/pricing",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://platform.lingyiwanwu.com/",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://support.anthropic.com/en/articles/9125743-what-is-the-external-researcher-access-program",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://www.anyscale.com/pricing",
+        "url": "https://septorlabs.com/pricing",
         "ok": true,
         "status": 200
       }
