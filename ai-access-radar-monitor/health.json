@@ -1,6 +1,6 @@
 {
   "status": "degraded",
-  "checkedAt": "2026-12-08T02:13:22Z",
+  "checkedAt": "2026-12-08T18:40:41Z",
   "schedule": "every 6 hours",
   "site": {
     "url": "https://smoky-anchor-5950.hosted.pageshare.ai/?health=1",
@@ -20,108 +20,109 @@
   "sources": {
     "totalConfigured": 150,
     "checkedThisRun": 20,
-    "reachable": 20,
-    "failed": 0,
+    "reachable": 19,
+    "failed": 1,
     "results": [
       {
-        "url": "https://docs.aimlapi.com/faq/free-tier",
+        "url": "https://www.veryfi.com/pricing/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://ollama.com/pricing",
+        "url": "https://www.mixedbread.com/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://modelscope.cn/docs/model-service/API-Inference/limits",
+        "url": "https://nanonets.com/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://friendli.ai/docs/guides/suite/credits",
+        "url": "https://www.twelvelabs.io/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://moondream.ai/pricing",
+        "url": "https://ocr.space/ocrapi",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://docs.sarvam.ai/api/getting-started/ratelimits",
+        "url": "https://www.photoroom.com/api/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://poolside.ai/models",
+        "url": "https://www.nutrient.io/api/pricing/data-extraction-api/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.upstage.ai/pricing/api",
+        "url": "https://app.unrealspeech.com/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://runware.ai/pricing",
+        "url": "https://www.lmnt.com/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://aihorde.net/",
+        "url": "https://lightning.ai/docs/platform/inference/model-apis",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://chutes.ai/news/community-announcement-february",
+        "url": "https://docs.inceptionlabs.ai/get-started/models",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.requesty.ai/pricing",
+        "url": "https://docs.apifree.ai/model-apis/payment-pricing",
+        "ok": false,
+        "status": null,
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      {
+        "url": "https://www.quota.cheap/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://aki.io/",
+        "url": "https://cn8.io/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.nscale.com/product/serverless",
+        "url": "https://hoonify.com/products/inference/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.beam.cloud/pricing",
+        "url": "https://www.yepapi.com/ai-api",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://kilo.ai/docs/gateway/models-and-providers",
+        "url": "https://llm.resayil.io/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.aionlabs.ai/docs/rate-limits/",
+        "url": "https://oxyy.ai/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://docs.llm7.io/limits",
-        "ok": true,
-        "status": 404
-      },
-      {
-        "url": "https://opencode.ai/docs/zen",
+        "url": "https://api.airforce/pricing/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://septorlabs.com/pricing",
+        "url": "https://kie.ai/",
         "ok": true,
-        "status": 200
+        "status": 403
       }
     ]
   }
