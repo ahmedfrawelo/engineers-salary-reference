@@ -1,6 +1,6 @@
 {
   "status": "degraded",
-  "checkedAt": "2026-12-10T03:14:55Z",
+  "checkedAt": "2026-12-10T22:58:41Z",
   "schedule": "every 6 hours",
   "site": {
     "url": "https://smoky-anchor-5950.hosted.pageshare.ai/?health=1",
@@ -20,106 +20,107 @@
   "sources": {
     "totalConfigured": 150,
     "checkedThisRun": 20,
-    "reachable": 20,
-    "failed": 0,
+    "reachable": 19,
+    "failed": 1,
     "results": [
       {
-        "url": "https://chutes.ai/news/community-announcement-february",
+        "url": "https://docs.inceptionlabs.ai/get-started/models",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.requesty.ai/pricing",
+        "url": "https://docs.apifree.ai/model-apis/payment-pricing",
+        "ok": false,
+        "status": null,
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      {
+        "url": "https://www.quota.cheap/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://aki.io/",
+        "url": "https://cn8.io/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.nscale.com/product/serverless",
+        "url": "https://hoonify.com/products/inference/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.beam.cloud/pricing",
+        "url": "https://www.yepapi.com/ai-api",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://kilo.ai/docs/gateway/models-and-providers",
+        "url": "https://llm.resayil.io/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.aionlabs.ai/docs/rate-limits/",
+        "url": "https://oxyy.ai/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://docs.llm7.io/limits",
+        "url": "https://api.airforce/pricing/",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://kie.ai/",
+        "ok": true,
+        "status": 403
+      },
+      {
+        "url": "https://www.routers.io/",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://plugsky.com/free-ai-api",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://www.morphllm.com/fast-apply-model",
+        "ok": true,
+        "status": 429
+      },
+      {
+        "url": "https://www.arcee.ai/trinity-builders-program",
         "ok": true,
         "status": 404
       },
       {
-        "url": "https://opencode.ai/docs/zen",
+        "url": "https://relace.ai/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://septorlabs.com/pricing",
+        "url": "https://mancer.tech/models",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.cartesia.ai/pricing",
+        "url": "https://www.awanllm.com/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.gladia.io/pricing",
+        "url": "https://platform.lingyiwanwu.com/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.infomaniak.com/en/hosting/ai-services/prices",
+        "url": "https://support.anthropic.com/en/articles/9125743-what-is-the-external-researcher-access-program",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.rev.ai/pricing",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://soniox.com/blog/2025-10-27-free-credits-update-for-soniox-api",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://www.hume.ai/pricing",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://www.speechmatics.com/pricing",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://ai.meta.com/llama/",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier.html",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+        "url": "https://www.anyscale.com/pricing",
         "ok": true,
         "status": 200
       }
