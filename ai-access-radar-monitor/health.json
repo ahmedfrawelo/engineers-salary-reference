@@ -1,6 +1,6 @@
 {
   "status": "degraded",
-  "checkedAt": "2026-12-10T22:58:41Z",
+  "checkedAt": "2026-12-11T15:18:00Z",
   "schedule": "every 6 hours",
   "site": {
     "url": "https://smoky-anchor-5950.hosted.pageshare.ai/?health=1",
@@ -12,7 +12,7 @@
     "manifestError": null,
     "version": "2026-08-24-1",
     "updatedAt": "2026-08-24",
-    "ageDays": 108,
+    "ageDays": 109,
     "stale": true,
     "providers": 150,
     "students": 15
@@ -24,103 +24,103 @@
     "failed": 1,
     "results": [
       {
-        "url": "https://docs.inceptionlabs.ai/get-started/models",
-        "ok": true,
-        "status": 200
-      },
-      {
-        "url": "https://docs.apifree.ai/model-apis/payment-pricing",
+        "url": "https://docs.clarifai.com/control/account-billing/",
         "ok": false,
         "status": null,
         "error": "<urlopen error [Errno -2] Name or service not known>"
       },
       {
-        "url": "https://www.quota.cheap/",
+        "url": "https://vercel.com/docs/ai-gateway/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://cn8.io/",
+        "url": "https://replicate.com/collections/try-for-free",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://hoonify.com/products/inference/",
+        "url": "https://modal.com/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.yepapi.com/ai-api",
+        "url": "https://www.baseten.co/pricing/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://llm.resayil.io/",
+        "url": "https://elevenlabs.io/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://oxyy.ai/",
+        "url": "https://www.assemblyai.com/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://api.airforce/pricing/",
+        "url": "https://deepgram.com/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://kie.ai/",
-        "ok": true,
-        "status": 403
-      },
-      {
-        "url": "https://www.routers.io/",
+        "url": "https://api.jina.ai/docs",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://plugsky.com/free-ai-api",
+        "url": "https://www.pinecone.io/pricing/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.morphllm.com/fast-apply-model",
-        "ok": true,
-        "status": 429
-      },
-      {
-        "url": "https://www.arcee.ai/trinity-builders-program",
-        "ok": true,
-        "status": 404
-      },
-      {
-        "url": "https://relace.ai/pricing",
+        "url": "https://docs.voyageai.com/docs/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://mancer.tech/models",
+        "url": "https://help.openai.com/en/articles/10306912-sharing-feedback-and-api-inputs-and-outputs-with-openai",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.awanllm.com/pricing",
+        "url": "https://anyapi.ai/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://platform.lingyiwanwu.com/",
+        "url": "https://free.ai/developer/",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://support.anthropic.com/en/articles/9125743-what-is-the-external-researcher-access-program",
+        "url": "https://platform.stability.ai/pricing",
         "ok": true,
         "status": 200
       },
       {
-        "url": "https://www.anyscale.com/pricing",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://help.ovhcloud.com/csm/asia-public-cloud-ai-endpoints-capabilities?id=kb_article_view&sysparm_article=KB0065413",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://docs.z.ai/guides/overview/pricing",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://docs.byteplus.com/api/docs/ModelArk/1399514",
+        "ok": true,
+        "status": 200
+      },
+      {
+        "url": "https://pollinations.ai/docs",
         "ok": true,
         "status": 200
       }
